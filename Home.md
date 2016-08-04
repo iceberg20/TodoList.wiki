@@ -41,7 +41,7 @@ Resultado final:
 
 * Depois:
 
-![](https://github.com/iceberg20/TodoList/blob/master/Documentacao/Responsive/print9.png)
+![](https://github.com/iceberg20/TodoList/blob/master/Documentacao/Responsive/print3.png)
 
 
 
