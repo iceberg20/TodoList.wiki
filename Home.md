@@ -26,3 +26,23 @@ Resultado final:
 ![](https://github.com/iceberg20/TodoList/blob/master/Documentacao/Responsive/print3.png)
 
 ## DataTable - Responsive com PrimeFaces
+
+Tendo instalado a dependência do BootsFaces como mostrado anteriormente, você obterá a dependência do PrimeFaces. Desse modo, será fácil deixar uma tabela responsiva utilizando a propriedade "priority" dentro das colunas selecionadas. Esse atributo hierarquiza as tabelas de acordo com os valores definidos, tendo maior prioridade os valores mais baixos. Em resumo, quando uma página é comprimida as tabelas com menor prioridade são eliminadas.
+
+Exemplo de código:
+
+![](https://github.com/iceberg20/TodoList/blob/master/Documentacao/Responsive/print6.png)
+
+Resultado final:
+
+* Antes:
+
+![](https://github.com/iceberg20/TodoList/blob/master/Documentacao/Responsive/print10.png)
+
+* Depois:
+
+![](https://github.com/iceberg20/TodoList/blob/master/Documentacao/Responsive/print9.png)
+
+
+
+
